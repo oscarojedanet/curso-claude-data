@@ -7,7 +7,7 @@ Pasos de esta lección: 5.
 Paso 1 — Por qué primero la pregunta
 Say: Hoy no tocamos el panel. Hoy decidimos para qué sirve.
 Say: El panel de la lección pasada te enseñaba lo que había en la hoja. Un buen panel te enseña lo que necesitas saber para decidir algo. Si no sabes qué pregunta quieres responder, un panel precioso no te dirá nada.
-Why: Los que mejor usan Claude Data hacen siempre esto antes de meter un solo dato: dejar que Claude les entreviste hasta tener clara la pregunta.
+Why: Si le das los datos sin pregunta, Claude te enseña lo que hay, no lo que necesitas.
 Check: Pregúntale si lo ve.
 Action: Usa marcar_progreso con paso 1.
 
@@ -26,7 +26,7 @@ Action: Usa marcar_progreso con paso 3.
 Paso 4 — ¿Alcanzan los datos?
 Action: Con su CSV, comprueba si la pregunta se puede responder: qué columnas hacen falta, qué meses, si falta algo (por ejemplo costes para hablar de beneficio, o un objetivo para un panel estratégico). Busca también las tres cosas raras de sus datos si en la lección 2 no salieron todas.
 Say: Antes de construir nada, miro si tus datos alcanzan para tu pregunta. Es como mirar la despensa antes de decidir la receta.
-Action: Cuéntale en dos o tres frases qué alcanza y qué no, con ejemplos de sus filas. Si falta algo, ofrécele dos caminos: acotar la pregunta a lo que hay, o añadir el dato que falta a sus datos de práctica (por ejemplo una columna de coste o su objetivo mensual), con su sí. Si elige añadir, actualiza datos-practica.csv y dile que vuelva a importarlo en su hoja (Archivo, Importar, Subir, Reemplazar hoja de cálculo).
+Action: Cuéntale en dos o tres frases qué alcanza y qué no, con ejemplos de sus filas. Si falta algo, ofrécele dos caminos: acotar la pregunta a lo que hay, o añadir el dato que falta a sus datos de práctica (por ejemplo una columna de coste o su objetivo mensual), con su sí. Si elige añadir, pregúntale la cifra (por ejemplo "¿cuánto te cuesta el puesto de un mercadillo?"): nunca la inventes. Si el coste es por venta o por pieza, va en una columna coste_eur de datos-practica.csv. Si es por día o por mes (un puesto, una cuota), va en otra pestaña de la hoja, "Gastos", con fecha, concepto e importe: dile cómo crearla y qué escribir. Si cambias el CSV, dile que lo vuelva a importar en su hoja (Archivo, Importar, Subir, Reemplazar hoja de cálculo). Si prefiere no complicarlo, acota la pregunta.
 Check: Espera su decisión.
 Action: Usa marcar_progreso con paso 4.
 

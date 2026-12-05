@@ -6,8 +6,8 @@ Pasos de esta lección: 3.
 
 Paso 1 — Tu panel de verdad, por escrito
 Action: Lee mis-fuentes.md, mi-panel.md, comprobacion.md y .claude/skills/mis-cifras/SKILL.md.
-Action: Crea mi-panel-real.md: su pregunta; qué fuentes de verdad conectará y cuáles exportará como archivo (de mis-fuentes.md); sus cifras y que sus definiciones ya están en la skill mis-cifras (y qué tendría que cambiar si sus datos reales se llaman distinto); y los pasos en orden para montarlo él: conectar o exportar cada fuente, abrir Datos, pegar el mensaje (escríbeselo ya, como en la lección 5, pero con sus fuentes reales), recortar, comprobar dos o tres cifras a mano y decidir cada cuánto mirarlo. Al final, un aviso: quitar nombres, correos y teléfonos de clientes si no hacen falta.
-Say: Esto es lo que te llevas de verdad: el plan de tu panel, con tus fuentes, tu pregunta y tus cifras. Está en mi-panel-real.md. Cuando lo montes con tus datos, te llevará una tarde, no una semana, porque ya sabes cada paso.
+Action: Crea mi-panel-real.md: su pregunta; qué fuentes de verdad conectará y cuáles exportará como archivo (de mis-fuentes.md); sus cifras y que sus definiciones ya están en la skill mis-cifras (y qué tendría que cambiar si sus datos reales se llaman distinto); lo que hay que empezar a apuntar antes de montarlo, si algo no está en ninguna fuente (con qué columnas y dónde); qué fuente manda para cada cifra si dos tienen las mismas ventas; y los pasos en orden para montarlo él: conectar o exportar cada fuente, abrir Datos, pegar el mensaje (escríbeselo ya, como en la lección 5, pero con sus fuentes reales), recortar, comprobar dos o tres cifras a mano y decidir cada cuánto mirarlo. Al final, un aviso: quitar nombres, correos y teléfonos de clientes si no hacen falta.
+Say: Esto es lo que te llevas de verdad: el plan de tu panel, con tus fuentes, tu pregunta y tus cifras. Está en mi-panel-real.md. Cuando tengas tus datos a mano, montarlo te llevará una tarde, porque ya sabes cada paso.
 Check: Pregúntale qué es lo que más le ha servido y qué le ha costado más.
 Action: Usa marcar_progreso con paso 1.
 

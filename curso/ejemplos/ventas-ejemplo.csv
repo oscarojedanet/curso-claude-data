@@ -1,4 +1,4 @@
-pedido,fecha,cliente,servicio,importe_eur,canal,estado
+pedido,fecha,cliente,producto,importe_eur,canal,estado
 P0001,2026-07-01,Cliente 07,Clase grupal,12,Web,pagado
 P0002,2026-07-02,Cliente 06,Bono 4 clases,90,Instagram,pagado
 P0003,2026-07-02,Cliente 26,Clase individual,25,Google,pagado
@@ -134,6 +134,7 @@ P0131,2026-10-03,Cliente 55,Clase individual,25,Instagram,pagado
 P0132,2026-10-04,Cliente 36,Bono 4 clases,90,Instagram,pagado
 P0133,2026-10-05,Cliente 57,Bono 4 clases,90,Web,pagado
 P0134,2026-10-05,Cliente 22,Preparación examen,40,Recomendación,pagado
+P0084,2026-10-06,Cliente 27,Bono 4 clases,-90,Google,devuelto
 P0135,2026-10-06,Cliente 07,Bono 4 clases,90,Web,pagado
 P0136,2026-10-06,Cliente 20,Clase grupal,12,Web,pagado
 P0137,2026-10-06,Cliente 53,Clase individual,25,Recomendación,pagado
@@ -147,7 +148,6 @@ P0144,2026-10-11,Cliente 03,Bono 4 clases,90,Recomendación,pagado
 P0145,2026-10-11,Cliente 22,Clase individual,25,Recomendación,pagado
 P0146,2026-10-12,Cliente 33,Clase individual,25,Instagram,pagado
 P0147,2026-10-14,Cliente 40,Clase grupal,12,Instagram,pagado
-P0185,2026-10-14,Cliente 07,Bono 4 clases,-90,Web,devuelto
 P0148,2026-10-17,Cliente 14,Bono 4 clases,90,Google,pagado
 P0149,2026-10-17,Cliente 57,Bono 4 clases,90,Google,pagado
 P0150,2026-10-18,Cliente 41,Preparación examen,40,Web,pagado

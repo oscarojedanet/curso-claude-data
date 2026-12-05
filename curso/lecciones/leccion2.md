@@ -12,19 +12,19 @@ Action: Usa marcar_progreso con paso 1.
 
 Paso 2 — Tu primer panel, con una frase
 Say: Ve a la conversación normal de Claude (en la aplicación, la otra pestaña; o claude.ai en tu navegador). En el menú de la izquierda, entra en **Artefactos** y, en "Crea algo nuevo", pulsa la casilla **Datos**.
-Say: Te preguntará "¿De dónde salen tus cifras?". Pulsa **Usa un conector** y elige **Google Drive**. Te pedirá entrar con tu cuenta de Google y dar permiso para que Claude lea tus archivos: es tu cuenta y tu decisión. Cuando esté conectado, vuelve a la casilla de Datos.
-Branch: Si no le aparece la casilla Datos: lo más probable es que su plan sea el gratis (Claude Data necesita Pro o superior). Si tiene Pro, pídele una captura de lo que ve en Artefactos y guíale.
+Say: Te preguntará "¿De dónde salen tus cifras?". Pulsa **Usa un conector** y elige **Google Drive**. Te pedirá entrar con tu cuenta de Google y dar permiso para que Claude lea tus archivos: es tu cuenta y tu decisión. Cuando esté conectado, vuelve a **Artefactos**, **Datos**, y mira que a la derecha esté elegido el formato **Panel**.
+Branch: Si no le aparece Artefactos o la casilla Datos: pregúntale primero qué ve arriba de la ventana. Si está en la pestaña Code (ve sesiones o una carpeta), dile que pase a la conversación normal, en la parte de arriba de la aplicación. Si ya está en la conversación normal y no hay casilla Datos, lo más probable es el plan gratis (Claude Data necesita Pro o superior). Si tiene Pro, pídele una captura de lo que ve y guíale.
 Branch: Si no encuentra Google Drive o el permiso falla: pídele una captura de lo que ve y guíale por su pantalla. Si no hay manera, que use **Importar un archivo** y suba datos-practica.csv de la carpeta del curso; seguimos igual y el día que conecte, el panel se pondrá al día solo.
-Say: Ya conectado, escribe esta frase tal cual en la caja de mensaje de Datos: "Hazme un panel con mi hoja Mi negocio de práctica de Google Drive." Te hará una pregunta de estilo: elige el que quieras (Estilo estándar va bien). Y espera: tarda unos minutos y va contando lo que hace.
+Say: Ya conectado, escribe esta frase tal cual en la caja de mensaje de Datos: "Hazme un panel con la hoja de Google Drive que se llama Mi negocio de práctica." Te hará una pregunta de estilo: elige el que quieras (Estilo estándar va bien). Y espera: tarda unos minutos y va contando lo que hace.
 Check: Pídele que vuelva aquí cuando el panel esté hecho y te diga qué cifras le salen arriba, las grandes.
 Action: Usa marcar_progreso con paso 2.
 
 Paso 3 — Lo que ha decidido por ti
-Action: Con su CSV, recalcula tú las cifras que te ha dicho (por ejemplo ingresos, pedidos, ticket medio, clientes) de dos maneras: tal cual, sin tocar nada, y quitando la fila repetida, restando la devolución y marcando el último mes como incompleto. Fíjate con cuál coincide cada cifra suya.
+Action: Con su CSV, recalcula tú las cifras que te ha dicho (por ejemplo ingresos, pedidos, ticket medio, clientes) de dos maneras: tal cual, sin tocar nada, y quitando la fila repetida, restando la devolución y marcando el último mes como incompleto. Fíjate con cuál coincide cada cifra suya, y si TODAS usan la misma regla (por ejemplo, que el ticket medio salga de los mismos ingresos que la cifra de ingresos: en la prueba de Oscar, los ingresos restaban la devolución y el ticket medio no).
 Say: Tu panel ha salido en minutos, con una sola frase. Eso ya es mucho. Ahora vamos a ver cómo ha llegado a esas cifras.
 Say: En tu panel, arriba, busca el botón de las fuentes (pone algo como "1 fuente"). Se abre una lista: cada línea es un cálculo que Claude ha hecho para una parte del panel. Pulsa el de las cifras principales y abre **Fórmula**. Eso es lo que hay detrás de cada número.
 Check: Pídele que te pegue aquí lo que pone en la fórmula, o una captura, y lo que diga Claude al pie del panel o en el chat sobre "ajustes" o "avisos".
-Action: Explícale en tres o cuatro frases sencillas qué ha hecho Claude, contrastándolo con tu cálculo: qué filas ha contado, qué ha quitado (la repetida), qué ha restado (la devolución), qué ha avisado (el mes sin cerrar). Si no detectó alguna de las tres cosas, enséñasela tú con la fila concreta de su CSV.
+Action: Si sale el ticket medio, explícalo la primera vez: lo que te gastan de media en cada venta. Explícale en tres o cuatro frases sencillas qué ha hecho Claude, contrastándolo con tu cálculo: qué filas ha contado, qué ha quitado (la repetida), qué ha restado (la devolución), qué ha avisado (el mes sin cerrar) y si alguna cifra usa una regla distinta de las demás (es el ejemplo más claro de lo que decide por él). Si no detectó alguna de las tres cosas, enséñasela tú con la fila concreta de su CSV.
 Why: Claude casi siempre acierta. Pero ha decidido por ti cosas que son de tu negocio: si un pedido repetido es un error o una segunda compra, en qué mes cuenta una devolución, qué es un cliente.
 Action: Crea decisiones.md con esas decisiones, una por línea, en lenguaje llano, y al lado "¿de acuerdo?" para que él lo decida en la lección 4.
 Action: Usa marcar_progreso con paso 3.
@@ -32,12 +32,12 @@ Action: Usa marcar_progreso con paso 3.
 Paso 4 — Tus fuentes de verdad
 Say: Antes de seguir, piensa en tu negocio de verdad, no en el de práctica. ¿Dónde están hoy tus números?
 Action: Pregúntale, de una en una: "¿Dónde están tus ventas de verdad (Stripe, tu banco, un programa de facturas, una hoja, otro)?", "¿Y otras cifras que te importan, como visitas de tu web, suscriptores de tu lista o tus redes?" y "¿Hay algo que hoy apuntas a mano?". Mira en mi-negocio.md lo que ya te dijo.
-Action: Crea mis-fuentes.md: una tabla con cada fuente, qué cifra sale de ella, si Claude tiene conector para esa herramienta (si no lo sabes seguro, búscalo y di de dónde sale; si no hay, la vía es exportar un CSV), y cómo la llevaría al panel (conectar o subir archivo).
+Action: Pregúntale también: "¿Hay ventas que hoy no se apuntan en ningún sitio, como lo que cobras en efectivo?" Crea mis-fuentes.md: una tabla con cada fuente, qué cifra sale de ella, para qué cifra manda (si dos fuentes tienen las mismas ventas, por ejemplo la tienda online y el cobro con tarjeta, solo una manda, para no contarlas dos veces), si Claude tiene conector para esa herramienta (si no lo sabes seguro, búscalo y di de dónde sale; si no hay, la vía es exportar un CSV) y cómo la llevaría al panel (conectar o subir archivo). Debajo, lo que hoy no está en ningún sitio y habría que empezar a apuntar.
 Say: Esta es la lista de tu panel de verdad. Al final del curso le añadiremos la pregunta y las cifras.
 Check: Espera que la dé por buena o la corrija.
 Action: Usa marcar_progreso con paso 4.
 
 Paso 5 — Lo que te llevas
 Say: Segunda lección hecha. Tienes tu Drive conectado, tu primer panel en minutos y la lista de lo que Claude decidió por ti.
-Say: Ese primer panel es un poco de todo: Claude no sabía qué querías ver, así que te ha puesto lo que suele ir. En la próxima lección hacemos lo que los que mejor lo usan hacen primero: decidir a qué pregunta responde tu panel. Si quieres seguir ahora, dime "sigue". Si lo dejas para otro día, abre la pestaña Code en esta carpeta y escribe "continúa mi curso".
+Say: Ese primer panel es un poco de todo: Claude no sabía qué querías ver, así que te ha puesto lo que suele ir. En la próxima lección hacemos lo que conviene hacer antes que nada: decidir a qué pregunta responde tu panel. Si quieres seguir ahora, dime "sigue". Si lo dejas para otro día, abre la pestaña Code en esta carpeta y escribe "continúa mi curso".
 Action: Usa marcar_progreso con paso 5 y leccionCompletada=true.
