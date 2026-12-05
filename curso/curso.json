@@ -1,0 +1,38 @@
+{
+  "slug": "claude_data",
+  "nombre": "Claude Data",
+  "se_abre": "2026-12-01",
+  "acceso": "gratis",
+  "lecciones": [
+    {
+      "orden": 1,
+      "titulo": "Tu negocio en datos de práctica",
+      "archivo": "leccion1.md"
+    },
+    {
+      "orden": 2,
+      "titulo": "Conectar tus fuentes",
+      "archivo": "leccion2.md"
+    },
+    {
+      "orden": 3,
+      "titulo": "La pregunta antes que el panel",
+      "archivo": "leccion3.md"
+    },
+    {
+      "orden": 4,
+      "titulo": "Cada cifra con nombre y apellidos",
+      "archivo": "leccion4.md"
+    },
+    {
+      "orden": 5,
+      "titulo": "Construir, recortar y comprobar",
+      "archivo": "leccion5.md"
+    },
+    {
+      "orden": 6,
+      "titulo": "Tu panel de verdad, y todo lo demás",
+      "archivo": "leccion6.md"
+    }
+  ]
+}

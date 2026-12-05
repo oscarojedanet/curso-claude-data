@@ -1,0 +1,187 @@
+pedido,fecha,cliente,servicio,importe_eur,canal,estado
+P0001,2026-07-01,Cliente 07,Clase grupal,12,Web,pagado
+P0002,2026-07-02,Cliente 06,Bono 4 clases,90,Instagram,pagado
+P0003,2026-07-02,Cliente 26,Clase individual,25,Google,pagado
+P0004,2026-07-04,Cliente 18,Clase grupal,12,Recomendación,pagado
+P0005,2026-07-06,Cliente 60,Bono 4 clases,90,Instagram,pagado
+P0006,2026-07-07,Cliente 13,Clase grupal,12,Recomendación,pagado
+P0007,2026-07-08,Cliente 41,Clase grupal,12,Google,pagado
+P0008,2026-07-10,Cliente 43,Clase grupal,12,Web,pagado
+P0009,2026-07-10,Cliente 12,Bono 4 clases,90,Recomendación,pagado
+P0010,2026-07-10,Cliente 18,Preparación examen,40,Instagram,pagado
+P0011,2026-07-11,Cliente 01,Clase grupal,12,Google,pagado
+P0012,2026-07-11,Cliente 55,Clase grupal,12,Recomendación,pagado
+P0013,2026-07-11,Cliente 28,Preparación examen,40,Google,pagado
+P0014,2026-07-12,Cliente 11,Preparación examen,40,Recomendación,pagado
+P0015,2026-07-12,Cliente 17,Clase grupal,12,Instagram,pagado
+P0016,2026-07-15,Cliente 34,Clase grupal,12,Web,pagado
+P0017,2026-07-15,Cliente 10,Clase grupal,12,Recomendación,pagado
+P0018,2026-07-17,Cliente 41,Bono 4 clases,90,Web,pagado
+P0019,2026-07-17,Cliente 12,Clase grupal,12,Google,pagado
+P0020,2026-07-18,Cliente 41,Clase grupal,12,Recomendación,pagado
+P0021,2026-07-18,Cliente 07,Clase grupal,12,Instagram,pagado
+P0022,2026-07-19,Cliente 49,Clase grupal,12,Recomendación,pagado
+P0023,2026-07-21,Cliente 19,Bono 4 clases,90,Web,pagado
+P0024,2026-07-24,Cliente 58,Clase individual,25,Google,pagado
+P0025,2026-07-25,Cliente 21,Clase individual,25,Google,pagado
+P0026,2026-07-26,Cliente 50,Bono 4 clases,90,Web,pagado
+P0027,2026-07-27,Cliente 19,Clase individual,25,Recomendación,pagado
+P0028,2026-07-27,Cliente 19,Preparación examen,40,Recomendación,pagado
+P0029,2026-07-27,Cliente 25,Clase grupal,12,Recomendación,pagado
+P0030,2026-07-28,Cliente 24,Clase individual,25,Instagram,pagado
+P0031,2026-07-29,Cliente 24,Bono 4 clases,90,Google,pagado
+P0032,2026-07-29,Cliente 37,Clase grupal,12,Instagram,pagado
+P0033,2026-07-30,Cliente 28,Bono 4 clases,90,Recomendación,pagado
+P0034,2026-07-30,Cliente 04,Clase individual,25,Instagram,pagado
+P0035,2026-08-01,Cliente 39,Bono 4 clases,90,Instagram,pagado
+P0036,2026-08-02,Cliente 38,Preparación examen,40,Recomendación,pagado
+P0037,2026-08-02,Cliente 03,Clase grupal,12,Instagram,pagado
+P0038,2026-08-02,Cliente 50,Clase grupal,12,Web,pagado
+P0039,2026-08-03,Cliente 13,Preparación examen,40,Recomendación,pagado
+P0040,2026-08-04,Cliente 32,Preparación examen,40,Instagram,pagado
+P0040,2026-08-04,Cliente 32,Preparación examen,40,Instagram,pagado
+P0041,2026-08-04,Cliente 27,Bono 4 clases,90,Web,pagado
+P0042,2026-08-05,Cliente 54,Preparación examen,40,Recomendación,pagado
+P0043,2026-08-06,Cliente 03,Bono 4 clases,90,Instagram,pagado
+P0044,2026-08-06,Cliente 17,Clase grupal,12,Recomendación,pagado
+P0045,2026-08-07,Cliente 50,Bono 4 clases,90,Recomendación,pagado
+P0046,2026-08-07,Cliente 56,Preparación examen,40,Google,pagado
+P0047,2026-08-07,Cliente 21,Bono 4 clases,90,Instagram,pagado
+P0048,2026-08-08,Cliente 37,Clase individual,25,Web,pagado
+P0049,2026-08-10,Cliente 06,Preparación examen,40,Web,pagado
+P0050,2026-08-10,Cliente 60,Bono 4 clases,90,Recomendación,pagado
+P0051,2026-08-11,Cliente 43,Clase grupal,12,Web,pagado
+P0052,2026-08-12,Cliente 34,Preparación examen,40,Recomendación,pagado
+P0053,2026-08-13,Cliente 60,Clase grupal,12,Web,pagado
+P0054,2026-08-14,Cliente 55,Clase individual,25,Google,pagado
+P0055,2026-08-14,Cliente 03,Bono 4 clases,90,Web,pagado
+P0056,2026-08-15,Cliente 50,Bono 4 clases,90,Google,pagado
+P0057,2026-08-15,Cliente 56,Clase individual,25,Recomendación,pagado
+P0058,2026-08-15,Cliente 37,Preparación examen,40,Web,pagado
+P0059,2026-08-16,Cliente 14,Preparación examen,40,Instagram,pagado
+P0060,2026-08-16,Cliente 60,Bono 4 clases,90,Recomendación,pagado
+P0061,2026-08-18,Cliente 08,Clase grupal,12,Web,pagado
+P0062,2026-08-18,Cliente 57,Preparación examen,40,Recomendación,pagado
+P0063,2026-08-18,Cliente 57,Clase individual,25,Recomendación,pagado
+P0064,2026-08-19,Cliente 53,Clase grupal,12,Web,pagado
+P0065,2026-08-20,Cliente 02,Preparación examen,40,Instagram,pagado
+P0066,2026-08-20,Cliente 45,Clase individual,25,Instagram,pagado
+P0067,2026-08-20,Cliente 36,Preparación examen,40,Google,pagado
+P0068,2026-08-21,Cliente 03,Bono 4 clases,90,Google,pagado
+P0069,2026-08-21,Cliente 50,Clase individual,25,Instagram,pagado
+P0070,2026-08-21,Cliente 54,Clase grupal,12,Google,pagado
+P0071,2026-08-24,Cliente 25,Preparación examen,40,Recomendación,pagado
+P0072,2026-08-24,Cliente 25,Clase grupal,12,Recomendación,pagado
+P0073,2026-08-24,Cliente 55,Preparación examen,40,Web,pagado
+P0074,2026-08-28,Cliente 33,Clase grupal,12,Web,pagado
+P0075,2026-08-28,Cliente 55,Preparación examen,40,Web,pagado
+P0076,2026-08-28,Cliente 41,Clase individual,25,Recomendación,pagado
+P0077,2026-08-29,Cliente 28,Preparación examen,40,Instagram,pagado
+P0078,2026-08-30,Cliente 24,Bono 4 clases,90,Recomendación,pagado
+P0079,2026-08-30,Cliente 46,Bono 4 clases,90,Recomendación,pagado
+P0080,2026-08-30,Cliente 32,Clase grupal,12,Google,pagado
+P0081,2026-08-31,Cliente 46,Clase individual,25,Recomendación,pagado
+P0082,2026-09-02,Cliente 35,Clase individual,25,Instagram,pagado
+P0083,2026-09-03,Cliente 34,Preparación examen,40,Instagram,pagado
+P0084,2026-09-03,Cliente 27,Bono 4 clases,90,Google,pagado
+P0085,2026-09-04,Cliente 50,Bono 4 clases,90,Recomendación,pagado
+P0086,2026-09-07,Cliente 35,Clase grupal,12,Web,pagado
+P0087,2026-09-07,Cliente 60,Clase grupal,12,Web,pagado
+P0088,2026-09-07,Cliente 26,Preparación examen,40,Recomendación,pagado
+P0089,2026-09-08,Cliente 43,Clase grupal,12,Google,pagado
+P0090,2026-09-09,Cliente 06,Preparación examen,40,Recomendación,pagado
+P0091,2026-09-10,Cliente 19,Bono 4 clases,90,Google,pagado
+P0092,2026-09-10,Cliente 37,Bono 4 clases,90,Google,pagado
+P0093,2026-09-10,Cliente 05,Clase individual,25,Web,pagado
+P0094,2026-09-11,Cliente 42,Clase grupal,12,Google,pagado
+P0095,2026-09-12,Cliente 20,Bono 4 clases,90,Instagram,pagado
+P0096,2026-09-13,Cliente 34,Clase individual,25,Instagram,pagado
+P0097,2026-09-13,Cliente 52,Clase grupal,12,Instagram,pagado
+P0098,2026-09-13,Cliente 12,Bono 4 clases,90,Web,pagado
+P0099,2026-09-14,Cliente 49,Clase individual,25,Instagram,pagado
+P0100,2026-09-14,Cliente 42,Bono 4 clases,90,Web,pagado
+P0101,2026-09-14,Cliente 40,Bono 4 clases,90,Google,pagado
+P0102,2026-09-15,Cliente 58,Bono 4 clases,90,Web,pagado
+P0103,2026-09-15,Cliente 20,Bono 4 clases,90,Google,pagado
+P0104,2026-09-16,Cliente 35,Clase grupal,12,Web,pagado
+P0105,2026-09-17,Cliente 53,Preparación examen,40,Google,pagado
+P0106,2026-09-17,Cliente 29,Clase grupal,12,Web,pagado
+P0107,2026-09-18,Cliente 17,Clase individual,25,Recomendación,pagado
+P0108,2026-09-18,Cliente 45,Preparación examen,40,Google,pagado
+P0109,2026-09-18,Cliente 25,Preparación examen,40,Instagram,pagado
+P0110,2026-09-19,Cliente 30,Clase individual,25,Google,pagado
+P0111,2026-09-20,Cliente 59,Clase grupal,12,Instagram,pagado
+P0112,2026-09-20,Cliente 31,Clase grupal,12,Recomendación,pagado
+P0113,2026-09-20,Cliente 58,Preparación examen,40,Instagram,pagado
+P0114,2026-09-21,Cliente 05,Bono 4 clases,90,Google,pagado
+P0115,2026-09-22,Cliente 11,Clase individual,25,Web,pagado
+P0116,2026-09-23,Cliente 02,Clase grupal,12,Recomendación,pagado
+P0117,2026-09-23,Cliente 49,Bono 4 clases,90,Instagram,pagado
+P0118,2026-09-23,Cliente 03,Bono 4 clases,90,Google,pagado
+P0119,2026-09-26,Cliente 57,Clase individual,25,Google,pagado
+P0120,2026-09-27,Cliente 47,Bono 4 clases,90,Recomendación,pagado
+P0121,2026-09-27,Cliente 09,Preparación examen,40,Instagram,pagado
+P0122,2026-09-27,Cliente 45,Clase grupal,12,Instagram,pagado
+P0123,2026-09-28,Cliente 33,Bono 4 clases,90,Web,pagado
+P0124,2026-09-28,Cliente 14,Bono 4 clases,90,Google,pagado
+P0125,2026-09-28,Cliente 33,Preparación examen,40,Instagram,pagado
+P0126,2026-09-29,Cliente 11,Bono 4 clases,90,Google,pagado
+P0127,2026-09-29,Cliente 35,Preparación examen,40,Google,pagado
+P0128,2026-09-30,Cliente 11,Clase grupal,12,Web,pagado
+P0129,2026-09-30,Cliente 28,Clase individual,25,Instagram,pagado
+P0130,2026-10-01,Cliente 20,Clase individual,25,Recomendación,pagado
+P0131,2026-10-03,Cliente 55,Clase individual,25,Instagram,pagado
+P0132,2026-10-04,Cliente 36,Bono 4 clases,90,Instagram,pagado
+P0133,2026-10-05,Cliente 57,Bono 4 clases,90,Web,pagado
+P0134,2026-10-05,Cliente 22,Preparación examen,40,Recomendación,pagado
+P0135,2026-10-06,Cliente 07,Bono 4 clases,90,Web,pagado
+P0136,2026-10-06,Cliente 20,Clase grupal,12,Web,pagado
+P0137,2026-10-06,Cliente 53,Clase individual,25,Recomendación,pagado
+P0138,2026-10-07,Cliente 51,Clase grupal,12,Web,pagado
+P0139,2026-10-08,Cliente 58,Clase individual,25,Recomendación,pagado
+P0140,2026-10-09,Cliente 43,Clase individual,25,Instagram,pagado
+P0141,2026-10-10,Cliente 34,Clase grupal,12,Web,pagado
+P0142,2026-10-10,Cliente 60,Clase grupal,12,Instagram,pagado
+P0143,2026-10-10,Cliente 46,Bono 4 clases,90,Instagram,pagado
+P0144,2026-10-11,Cliente 03,Bono 4 clases,90,Recomendación,pagado
+P0145,2026-10-11,Cliente 22,Clase individual,25,Recomendación,pagado
+P0146,2026-10-12,Cliente 33,Clase individual,25,Instagram,pagado
+P0147,2026-10-14,Cliente 40,Clase grupal,12,Instagram,pagado
+P0185,2026-10-14,Cliente 07,Bono 4 clases,-90,Web,devuelto
+P0148,2026-10-17,Cliente 14,Bono 4 clases,90,Google,pagado
+P0149,2026-10-17,Cliente 57,Bono 4 clases,90,Google,pagado
+P0150,2026-10-18,Cliente 41,Preparación examen,40,Web,pagado
+P0151,2026-10-20,Cliente 32,Preparación examen,40,Instagram,pagado
+P0152,2026-10-21,Cliente 36,Clase grupal,12,Google,pagado
+P0153,2026-10-21,Cliente 46,Bono 4 clases,90,Web,pagado
+P0154,2026-10-21,Cliente 12,Clase grupal,12,Recomendación,pagado
+P0155,2026-10-23,Cliente 60,Preparación examen,40,Google,pagado
+P0156,2026-10-23,Cliente 49,Clase grupal,12,Web,pagado
+P0157,2026-10-24,Cliente 49,Clase grupal,12,Recomendación,pagado
+P0158,2026-10-24,Cliente 18,Clase grupal,12,Instagram,pagado
+P0159,2026-10-26,Cliente 39,Clase grupal,12,Google,pagado
+P0160,2026-10-26,Cliente 40,Bono 4 clases,90,Google,pagado
+P0161,2026-10-28,Cliente 45,Clase individual,25,Recomendación,pagado
+P0162,2026-10-29,Cliente 57,Bono 4 clases,90,Web,pagado
+P0163,2026-10-31,Cliente 30,Clase individual,25,Recomendación,pagado
+P0164,2026-11-01,Cliente 16,Clase individual,25,Instagram,pagado
+P0165,2026-11-03,Cliente 56,Clase grupal,12,Recomendación,pagado
+P0166,2026-11-05,Cliente 49,Clase individual,25,Recomendación,pagado
+P0167,2026-11-06,Cliente 03,Clase grupal,12,Google,pagado
+P0168,2026-11-07,Cliente 11,Clase grupal,12,Recomendación,pagado
+P0169,2026-11-08,Cliente 04,Clase individual,25,Recomendación,pagado
+P0170,2026-11-10,Cliente 07,Preparación examen,40,Recomendación,pagado
+P0171,2026-11-11,Cliente 31,Preparación examen,40,Web,pagado
+P0172,2026-11-12,Cliente 24,Clase grupal,12,Web,pagado
+P0173,2026-11-12,Cliente 54,Preparación examen,40,Instagram,pagado
+P0174,2026-11-12,Cliente 12,Clase individual,25,Recomendación,pagado
+P0175,2026-11-13,Cliente 19,Bono 4 clases,90,Recomendación,pagado
+P0176,2026-11-14,Cliente 40,Bono 4 clases,90,Google,pagado
+P0177,2026-11-15,Cliente 35,Clase grupal,12,Instagram,pagado
+P0178,2026-11-15,Cliente 13,Bono 4 clases,90,Google,pagado
+P0179,2026-11-16,Cliente 02,Bono 4 clases,90,Instagram,pagado
+P0180,2026-11-18,Cliente 53,Clase grupal,12,Google,pagado
+P0181,2026-11-19,Cliente 03,Preparación examen,40,Google,pagado
+P0182,2026-11-19,Cliente 11,Preparación examen,40,Recomendación,pagado
+P0183,2026-11-19,Cliente 40,Preparación examen,40,Web,pagado
+P0184,2026-11-20,Cliente 01,Clase grupal,12,Web,pagado
