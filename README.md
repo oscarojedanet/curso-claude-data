@@ -21,7 +21,7 @@ Una hora y cuarto, a tu ritmo.
    comprobáis que los datos alcanzan. Terminas con: la pregunta a la que responde tu panel.
 4. **Cada cifra con nombre y apellidos.** Decides qué es una venta, un cliente o un ingreso, y lo
    guardas en una skill para que Claude no tenga que adivinarlo. Terminas con: tus definiciones,
-   guardadas para siempre.
+   guardadas, para no repetirlas cada vez.
 5. **Construir, recortar y comprobar.** El panel bueno, sin adornos; cada cifra comprobada; cambias un
    número en la hoja y ves que el panel lo recoge. Terminas con: un panel del que te fías y el plan
    para el tuyo de verdad.
@@ -30,7 +30,8 @@ Una hora y cuarto, a tu ritmo.
 
 - La aplicación de Claude para Windows o Mac (https://claude.ai/download) con el plan Pro (en España,
   18 euros al mes, o 15 pagando el año, más impuestos). Claude Data no está en el plan gratis.
-- Una cuenta de Google, para la hoja de práctica.
+- Una cuenta de Google, para la hoja de práctica. Si prefieres no conectarla,
+  puedes hacer el curso entero subiendo un archivo.
 - Una hora y cuarto, seguida o repartida. El curso recuerda por dónde ibas.
 
 ## Cómo empezar
